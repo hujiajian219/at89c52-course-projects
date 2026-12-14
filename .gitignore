@@ -1,0 +1,22 @@
+# Keil C51 build & IDE artifacts
+Objects/
+Listings/
+*.uvgui.*
+*.bak
+*.plg
+*.lnp
+*.M51
+*.OBJ
+*.LST
+*.hex
+
+# Proteus backups & workspace state
+Project Backups/
+*.workspace
+Last Loaded *.DBK
+*.pdsbak
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.workbuddy/
